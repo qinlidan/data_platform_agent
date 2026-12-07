@@ -20,7 +20,7 @@ spring:
     # PostgreSQL 向量库数据源（Spring Data JPA）
     postgres:
       driver-class-name: org.postgresql.Driver
-      jdbc-url: jdbc:postgresql://pgm-bp1126w1n8041x88.pg.rds.aliyuncs.com:5432/knowledge_vector?useUnicode=true&characterEncoding=UTF-8&useSSL=false
+      jdbc-url: jdbc:postgresql://pgm-bp1126w1n8041x88do.pg.rds.aliyuncs.com:5432/knowledge_vector?useUnicode=true&characterEncoding=UTF-8&useSSL=false
       username: test_pgvector
       password: 1987WDD@
       jpa:
